@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.netlify
+_archtest.html
+_uastest.html
+_detest.html
