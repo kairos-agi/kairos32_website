@@ -28,5 +28,5 @@ A static site with no build step. To preview it, open `index.html` directly, or 
 | `static/figures/` | Figures cropped from the paper | — |
 
 ## Before publishing
-- Code, HF and ModelScope links follow the paper's front page. `github.com/kairos-agi` and the ModelScope collection are unverified.
+- Code, HF and ModelScope links follow the paper's front page. The code links point to `github.com/kairos-agi/kairos32`; the ModelScope collection is unverified.
 - The "ACE Robotics" credit appears only in the paper's logo; confirm it.
